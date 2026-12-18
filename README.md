@@ -38,6 +38,6 @@ In [my retrieval experiment](https://github.com/Nadercr7/CRAG/blob/main/results/
 - **Automation** · [n8n workflow](https://github.com/Nadercr7/applied-ai-workbench/blob/main/site/workflow.json) · [Runbook generator](https://github.com/Nadercr7/workflow-doc-agent)
 - **Vision** · [Wadjet web](https://github.com/Nadercr7/wadjet_v2) · [Android](https://github.com/Nadercr7/wadjet_android) · [Tapetum](https://github.com/Nadercr7/tapetum)
 - **Data** · [Hourly forecasts](https://github.com/Nadercr7/bike-demand-planner) · [Retail audit](https://github.com/Nadercr7/retail-cancellation-audit)
-- **Practice** · [Python notebooks and exercises](https://github.com/Nadercr7/Python-Projects)
+- **Practice** · [Engineering lab](https://github.com/Nadercr7/engineering-lab) · [Data studies](https://github.com/Nadercr7/data-studies)
 
 </details>
