@@ -1,22 +1,43 @@
-![Nader Mohamed · AI engineering and Python automation](banner.png)
+<a href="https://nadercr7.github.io/"><img src="studio/cairo.png" width="100%" alt="Nader Mohamed · AI engineer in Egypt · Python, machine learning and automation"></a>
 
-I build tools for questions that come up at work. Which invoice is still open? Where does the policy say that? How many rides should we expect tomorrow?
+<p align="center">
+  <a href="https://nadercr7.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://nadercr7.github.io/applied-ai-workbench/site/"><strong>Try the demos</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/nadermohamed7/"><strong>LinkedIn</strong></a>
+</p>
 
-**[Explore my portfolio](https://nadercr7.github.io/)** · [Try seven browser demos](https://nadercr7.github.io/applied-ai-workbench/site/) · [LinkedIn](https://www.linkedin.com/in/nadermohamed7/)
+I’m Nader. I build Python tools for teams working with documents, spreadsheets and video. I like starting with a case that could trip the software up, like two payments for one invoice.
 
-### Start with a real example
+## Pick a project
 
-| Project | Try this |
-| --- | --- |
-| [PDF answers with citations](https://github.com/Nadercr7/rag-pdf-qa) | Compare a documented vacation policy with a question about contractors that the handbook never answers. |
-| [Invoice reconciliation](https://nadercr7.github.io/applied-ai-workbench/site/#invoice) | Change the second payment to $100 and export the $20 shortfall. |
-| [Wadjet](https://github.com/Nadercr7/wadjet_v2) | See how an image classifier runs in the browser for an Egyptian heritage project. |
-| [Bike demand](https://nadercr7.github.io/bike-demand-planner/) | Inspect an hour when the forecast missed badly. Across 2,129 matched hours the mean miss fell from 70.6 to 55.2 rides. |
-| [Tapetum](https://nadercr7.github.io/tapetum/) | Follow a video through its transcript and sampled frames. |
-| [Retail audit](https://nadercr7.github.io/retail-cancellation-audit/) | Find out why I kept the final nine days of data out of a monthly comparison. |
+<p align="center">
+<a href="https://github.com/Nadercr7/rag-pdf-qa"><img src="studio/p0.png" width="49%" alt="Ask the handbook — Find a rule and its source"></a>
+<a href="https://nadercr7.github.io/applied-ai-workbench/site/#invoice"><img src="studio/p1.png" width="49%" alt="Operations lab — Review a split payment"></a>
+</p>
 
-### A trade-off I keep coming back to
+<p align="center">
+<a href="https://github.com/Nadercr7/wadjet_v2"><img src="studio/p2.png" width="49%" alt="Wadjet — Read Egyptian glyphs"></a>
+<a href="https://nadercr7.github.io/bike-demand-planner/"><img src="studio/p3.png" width="49%" alt="Tomorrow’s rides — Check a missed forecast"></a>
+</p>
 
-[Checking the evidence before answering](https://github.com/Nadercr7/CRAG/blob/main/results/report.md) reduced unsupported answers when sources were missing. It also cost some correct answers when the evidence was present. I keep both results in the report.
+<p align="center">
+<a href="https://nadercr7.github.io/tapetum/"><img src="studio/p4.png" width="49%" alt="Tapetum — Inspect a video timeline"></a>
+<a href="https://nadercr7.github.io/retail-cancellation-audit/"><img src="studio/p5.png" width="49%" alt="Retail audit — Spot a partial month"></a>
+</p>
 
-[Python exercises and notebooks](https://github.com/Nadercr7/Python-Projects) · [Workflow documentation](https://github.com/Nadercr7/workflow-doc-agent) · [Sales follow-up in n8n](https://nadercr7.github.io/applied-ai-workbench/site/#sales)
+**Try it in 20 seconds.** [Change the second receipt to $100](https://nadercr7.github.io/applied-ai-workbench/site/#invoice). The audit should flag $20 outstanding on B105. Download the CSV and check the row.
+
+<a href="https://github.com/Nadercr7/CRAG/blob/main/results/report.md"><img src="studio/desk.png" width="100%" alt="Evidence checks across 300 questions and 839 test cases"></a>
+
+In [my retrieval experiment](https://github.com/Nadercr7/CRAG/blob/main/results/report.md), the share of unsupported answers fell from **8.0% to 0.7%** when the source was missing. With good evidence, correct answers also fell from 48.7% to 43.7%. That second result is why I track both.
+
+<details>
+<summary><strong>Inside the projects · code and data</strong></summary>
+
+- **Document search** · [Python and Chroma](https://github.com/Nadercr7/rag-pdf-qa) · [17 sample questions](https://github.com/Nadercr7/rag-pdf-qa/blob/main/eval/golden.yaml)
+- **Automation** · [n8n workflow](https://github.com/Nadercr7/applied-ai-workbench/blob/main/site/workflow.json) · [Runbook generator](https://github.com/Nadercr7/workflow-doc-agent)
+- **Vision** · [Wadjet web](https://github.com/Nadercr7/wadjet_v2) · [Android](https://github.com/Nadercr7/wadjet_android) · [Tapetum](https://github.com/Nadercr7/tapetum)
+- **Data** · [Hourly forecasts](https://github.com/Nadercr7/bike-demand-planner) · [Retail audit](https://github.com/Nadercr7/retail-cancellation-audit)
+- **Practice** · [Python notebooks and exercises](https://github.com/Nadercr7/Python-Projects)
+
+</details>
